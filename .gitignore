@@ -1,0 +1,11 @@
+# Node
+node_modules/
+npm-debug.log*
+dist/
+# Angular
+.angular/
+.angular/cache/
+# Editor/OS
+.vscode/
+.DS_Store
+Thumbs.db
